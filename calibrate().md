@@ -10,5 +10,5 @@ This calibrate function will calibrate the drone ESCs to make them calibrated th
 
 ## Examples
 ```c++
-calibrate(drone, 20000); /*20 s is the time taken by the ESC to make that beep so this calibration process will take 40s (it may vary depending on the ESCs used)*/
+calibrate(parameters, 20000); /*20 s is the time taken by the ESC to make that beep so this calibration process will take 40s (it may vary depending on the ESCs used)*/
 ```
